@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "build": "pnpm with-env nitro build",
-    "dev": "pnpm with-env nitro dev",
+    "build": "node init && pnpm with-env nitro build",
+    "dev": "node init && pnpm with-env nitro dev",
     "prepare": "nitro prepare",
     "preview": "node .output/server/index.mjs",
     "clean": "git clean -xdf .cache .nitro .output .turbo .vercel node_modules",

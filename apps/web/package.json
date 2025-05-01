@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "pnpm with-env vite",
-    "build": "pnpm with-env vite build",
+    "dev": "node init && pnpm with-env vite",
+    "build": "node init && pnpm with-env vite build",
     "clean": "git clean -xdf .cache .turbo dist node_modules",
     "typecheck": "tsc -b",
     "pwa:generate": "pwa-assets-generator --preset minimal-2023 public/logo.svg",

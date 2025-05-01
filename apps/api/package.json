@@ -4,9 +4,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "start": "pnpm with-env node dist/index.js",
-    "build": "tsup",
-    "dev": "pnpm with-env tsx watch src/index.ts",
+    "start": "node init && pnpm with-env node dist/index.js",
+    "build": "node init && tsup",
+    "dev": "node init && pnpm with-env tsx watch src/index.ts",
     "clean": "git clean -xdf .cache .turbo .vercel node_modules",
     "lint": "eslint",
     "format": "prettier --check . --ignore-path ../../.gitignore",

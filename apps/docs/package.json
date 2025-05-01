@@ -3,13 +3,13 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "build": "pnpm with-env next build && pnpm build:post",
-    "build:post": "pnpm with-env tsx ./scripts/post-build.mts",
+    "build": "node init && pnpm with-env next build && pnpm build:post",
+    "build:post": "node init && pnpm with-env tsx ./scripts/post-build.mts",
     "clean": "git clean -xdf .cache .source .next .turbo node_modules",
-    "dev": "pnpm with-env next dev -p 5174",
+    "dev": "node init && pnpm with-env next dev -p 5174",
     "format": "prettier --check . --ignore-path ../../.gitignore",
     "lint": "fumadocs-mdx && tsx ./scripts/lint.mts && eslint .",
-    "start": "pnpm with-env next start -p 5174",
+    "start": "node init && pnpm with-env next start -p 5174",
     "typecheck": "tsc --noEmit",
     "postinstall": "fumadocs-mdx",
     "with-env": "dotenv -e ../../.env --"
